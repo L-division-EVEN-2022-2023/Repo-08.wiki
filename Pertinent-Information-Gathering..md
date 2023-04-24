@@ -63,3 +63,18 @@ We just need to calculate the time of both sound waves travelling time. When the
 * 5V HI-Link AC-DC Converter (For PCB Use Only)
 * Veroboard
 * 5V Power Supply
+
+# Prajwal
+
+## (A) Smart Dustbin
+
+### Principle:
+The smart dustbin uses an Ultrasonic sensor HC-SR04 to detect objects in front. 
+It then sends the signals to Arduino Uno. The Arduino understands the signal and sends a signal to the Servomotor which opens the flap on top of the dustbin.
+
+![Smart Dustbin]( https://www.flyrobo.in/image/catalog/blog/smart-dustbin-arduino/ezgif-4-093d31497232.gif)
+
+**Components Required**
+* Arduino Uno]
+* Ultrasonic sensor HC-SR04
+* SG-90 micro servo motor
