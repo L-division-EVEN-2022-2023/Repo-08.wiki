@@ -78,3 +78,11 @@ It then sends the signals to Arduino Uno. The Arduino understands the signal and
 * Arduino Uno]
 * Ultrasonic sensor HC-SR04
 * SG-90 micro servo motor
+
+
+# jssakjb
+
+|SI NO|ELECTRONIC OR MECHANICAL COMPONENT|MECHANISM|FUNCTION|TEAM MEMBER|LINK|
+|-----|----------------------------------|---------|--------|-----------|----|
+|1|AUTDINO, IR SENSOR,MCU,BLURTOOTH MODULE,IR TRANSMITER,NEOPIXEL,BULBS|BLUETOOTH CONTROLLED AURDINO|CONTROLE INTENSITY OF BULBS|DEEPTI|https://youtu.be/x0BXqbDmiHs|
+|2|SOLENOID LOCK,SENSOR,AURDINO,SOFTWARE SYSTEM APP|BASED ON SENSOR|DIGITAL LOCKING OF DOORS|DEEPTI|https://youtu.be/VP0qLUOdvuU|
