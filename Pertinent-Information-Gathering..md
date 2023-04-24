@@ -80,7 +80,7 @@ It then sends the signals to Arduino Uno. The Arduino understands the signal and
 * SG-90 micro servo motor
 
 
-# jssakjb
+# Deepti Amashi
 
 |SI NO|ELECTRONIC OR MECHANICAL COMPONENT|MECHANISM|FUNCTION|TEAM MEMBER|LINK|
 |-----|----------------------------------|---------|--------|-----------|----|
