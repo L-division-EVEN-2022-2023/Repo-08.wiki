@@ -19,8 +19,8 @@ After spreading water the moisture level goes up, and the sensor sends a signal 
 * 9V Battery
 * 5V Battery
 
-##(B)Arduino Mail Notifier
-###Principle
+## (B)Arduino Mail Notifier
+### Principle:
 Mail is usually delivered by mail man post man to our homes. We get important documents like bills, invitations, bank statements etc.If we don’t check our mail box regularly, we might miss the deadlines for payment of bills etc. It is a tedious job to regularly check for mail as mail boxes are often placed outside the house 
 ![Mail Alert system](https://www.electronicshub.org/wp-content/uploads/2016/11/Arduino-Mail-Notifier-2-760x440.jpg)
 
@@ -42,7 +42,7 @@ _2. Receiver Part_
 * Bread board (Prototyping board)
 * Connecting wires
 
-##(C)Smart Water Level Controller
+## (C)Smart Water Level Controller
 
 ### Principle 
 This project is based on Arduino and ultrasonic sensors.
