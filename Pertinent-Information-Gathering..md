@@ -1,7 +1,7 @@
 # Pavan:
 
-## # (A) Automatic Plant Watering System:
-## **Principle Behind Automatic Plant Watering System**
+## (A) Automatic Plant Watering System:
+### Principle Behind Automatic Plant Watering System**
 We all know when the soil gets dry, the plants need water for living. So we set a threshold value of the moisture level of the soil. When the moisture level goes the below threshold value, the pump spread water on the soil. The moisture is sensed by the moisture sensor.
 After spreading water the moisture level goes up, and the sensor sends a signal to the pump to stop the water flow. By using this method, the plants get automatically watered.
 
