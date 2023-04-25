@@ -86,3 +86,12 @@ It then sends the signals to Arduino Uno. The Arduino understands the signal and
 |-----|----------------------------------|---------|--------|-----------|----|
 |1|AUTDINO, IR SENSOR,MCU,BLURTOOTH MODULE,IR TRANSMITER,NEOPIXEL,BULBS|BLUETOOTH CONTROLLED AURDINO|CONTROLE INTENSITY OF BULBS|DEEPTI|https://youtu.be/x0BXqbDmiHs|
 |2|SOLENOID LOCK,SENSOR,AURDINO,SOFTWARE SYSTEM APP|BASED ON SENSOR|DIGITAL LOCKING OF DOORS|DEEPTI|https://youtu.be/VP0qLUOdvuU|
+
+| Electronics or mechanical components| Mechanism or working principle identified| Links|Name|
+|-------------------------------------|------------------------------------------|------|----|
+1}Arduino  Pro mini| To communicate with computer using merely a usb|
+  HC-SRO4 ultrasonic Module|Trig pin is used to trigger ultrasonic sound pulses|https://youtu.be/hJ8lIo_TbwU|Pavitra|
+  L293D Motor Drive|Recieves signals from the microprocessor & Transmitsthe relative signal to the motors|
+ IRMdule| Applying  a voltage to a pair of IR tight -emitting diodes which in turn.emit infrared light|
+ caster wheel|Enables relatively easy rolling movement of the object|
+2}Arduino UNO,servo motor,LDR,Resistors,Breadboard,3D body parts,potentiometer|Inputs:sensors & switches are connected to give it information ,work on PWW principle|https://iotprojectsideas.com/dual-axis-solar-tracker-arduino-project-using-ldr-servo-motors/| Pavitra|
