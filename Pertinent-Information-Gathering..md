@@ -95,3 +95,8 @@ It then sends the signals to Arduino Uno. The Arduino understands the signal and
  IRMdule| Applying  a voltage to a pair of IR tight -emitting diodes which in turn.emit infrared light|
  caster wheel|Enables relatively easy rolling movement of the object|
 2}Arduino UNO,servo motor,LDR,Resistors,Breadboard,3D body parts,potentiometer|Inputs:sensors & switches are connected to give it information ,work on PWW principle|https://iotprojectsideas.com/dual-axis-solar-tracker-arduino-project-using-ldr-servo-motors/| Pavitra|
+
+|si no|Electronic components or Mechanical components| Mechanism/working principle |link|name|
+|-----|----------------------------------------------|-----------------------------|----|----|
+|1|Rain sensor,Ardino board,Breadboard,jumper wires,LED BULBS|It works on the principle of resistance.|[https:yputu.be/H62xzx-4A0](https://www.arduino.cc/en/software)|Daneshwari|
+|2|zero PCB board,4017-IC,Relay,Variable resistor,MIC,BC547,bulbs|it works on the principle ofit uses a microphone within the circuit to detect noises to turn on LEDs|https://yputub.be/_eFW_4HKhys|Daneshwari|
