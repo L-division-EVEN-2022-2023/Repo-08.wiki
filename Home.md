@@ -1,1 +1,1 @@
-## Welcome to the GITHUB Page of Team 8. . . . .
+## Welcome to the github Page of Team 8. . . . .
