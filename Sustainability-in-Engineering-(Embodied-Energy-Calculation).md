@@ -20,3 +20,9 @@ RECYCLED   MATERIAL
 |  HINGE | - | - | - | - | 0.01 | 2 | - | 0.02 | 8.9 | 0.178|
 | FOAM SHEET| 0.035 | 0.305 | 0.08 | 0.74*10^-3 | 0.0461 | 1| 0.74*10^-3 | 0.0461 | 85  | 4.9 |
 | | | | | | |  | | | |Total = 5.6476 | 
+
+## Alternative use of Foam Sheet
+
+*Instead of foam sheet we can use natural fiber panel
+ having unit embodied energy 55 MJ/kg.
+ while foam sheet has unit embodied energy of 85 MJ/kg
